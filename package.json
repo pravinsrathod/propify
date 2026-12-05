@@ -1,0 +1,23 @@
+{
+  "name": "propify",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Automation engine for the Propify Shopify store: trend finding, sourcing, listing and order routing.",
+  "scripts": {
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  },
+  "dependencies": {
+    "zod": "^3.25.76"
+  }
+}
