@@ -10,6 +10,11 @@ const schema = z.object({
   PRICE_MARKUP: z.coerce.number().min(1).default(2.5),
   MIN_MARGIN: z.coerce.number().min(0).max(0.95).default(0.3),
   ANTHROPIC_API_KEY: z.string().optional(),
+  SUPPLIER_FEED_URL: z.string().url().optional(),
+  DEFAULT_SHIPPING_COST: z.coerce.number().min(0).default(70),
+  COD_CALLBACK_TOKEN: z.string().min(16).optional(),
+  DATA_DIR: z.string().default("./data"),
+  PORT: z.coerce.number().int().default(3000),
   ANTHROPIC_MODEL: z.string().default("claude-sonnet-5-5"),
 });
 
